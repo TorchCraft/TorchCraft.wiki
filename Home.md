@@ -8,11 +8,12 @@ Welcome to the TorchCraft wiki!
 - [ ] Checkout `develop`.
 - [ ] Bump rockspeck.
 - [ ] Update `quick_setup.sh` to use new release link.
-- [ ] Update luarocks command at the end of `docs/user/installation.md`.
 - [ ] Commit and merge into `master` (preferably with a PR, so that you can tag that).
 - [ ] Build `Release` and `DLL-Release`, zip them together with the binaries in `BWEnv/bin`.
-  - You should have something like:
-    ```
+
+- You should have something like:
+
+```
 $ tree torchcraft-v1.0-0
 .
 ├── bin
@@ -31,5 +32,6 @@ $ tree torchcraft-v1.0-0
 
 1 directory, 12 files
 ```
+
 - [ ] Create new release in the form of `v1.0-0` (see previous releases, make tag == release).
 - [ ] Now go enjoy a pint or something.
