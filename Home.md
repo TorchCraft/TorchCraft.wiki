@@ -12,7 +12,7 @@ Welcome to the TorchCraft wiki!
 - [ ] Create a PR against `develop`.
 - [ ] Build `Release` and `DLL-Release`, zip them together with the binaries in `BWEnv/bin`.
 
-- You should have something like:
+You should now have something like:
 
 ```
 $ tree torchcraft-v1.0-0
