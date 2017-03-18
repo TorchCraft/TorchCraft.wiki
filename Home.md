@@ -15,7 +15,7 @@ Welcome to the TorchCraft wiki!
 You should now have something like:
 
 ```
-$ tree torchcraft-v1.0-0
+$ tree torchcraft-v1.1-2
 .
 ├── bin
 │   ├── bwheadless.exe
@@ -29,9 +29,18 @@ $ tree torchcraft-v1.0-0
 │   ├── README
 │   └── self_play.bat
 ├── BWEnv.dll
-└── BWEnv.exe
+├── BWEnv.exe
+├── config
+│   ├── bwapi.ini
+│   └── torchcraft.ini
+└── maps
+    └── micro
+        ├── dragoons_zealots.scm
+        ├── m5v5_c_far.scm
+        ├── sp_dragoons_zealots.scm
+        └── sp_m5v5_c_far.scm
 
-1 directory, 12 files
+4 directories, 18 files
 ```
 
 - [ ] Merge PR.
