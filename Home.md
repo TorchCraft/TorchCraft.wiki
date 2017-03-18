@@ -5,10 +5,11 @@ Welcome to the TorchCraft wiki!
 
 ## Checklist for new release
 
-- [ ] Checkout `develop`.
-- [ ] Bump rockspeck.
+- [ ] Checkout `develop`, make new branch.
+- [ ] Rename rockspec and bump version inside (and in `CMakeLists.txt`).
 - [ ] Update `quick_setup.sh` to use new release link.
-- [ ] Commit and merge into `master` (preferably with a PR, so that you can tag that).
+- [ ] Update `CMakeLists.txt`
+- [ ] Create a PR against `develop`.
 - [ ] Build `Release` and `DLL-Release`, zip them together with the binaries in `BWEnv/bin`.
 
 - You should have something like:
@@ -33,5 +34,6 @@ $ tree torchcraft-v1.0-0
 1 directory, 12 files
 ```
 
-- [ ] Create new release in the form of `v1.0-0` (see previous releases, make tag == release).
+- [ ] Merge PR.
+- [ ] Create new release in the form of `vmajor.minor-patch` (see previous releases, make tag == release).
 - [ ] Now go enjoy a pint or something.
